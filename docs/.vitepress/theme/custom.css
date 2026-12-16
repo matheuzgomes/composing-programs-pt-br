@@ -1,0 +1,11 @@
+.env-diagram {
+  width: 100%;
+  border: 0;
+  margin: 1rem 0;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.dark .env-diagram {
+  filter: invert(0.9) hue-rotate(180deg);
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;font-family:sans-serif}</style><script src="./pytutor-runtime.js"></script></head><body><iframe class='env-diagram' srcdoc="<!DOCTYPE html>
+<html>
+<head>
+<meta charset='utf-8'>
+<base target='_parent'>
+<style>
+/* Only the root element scrolls: an overflow value on <body> too would make
+   <body> its own scroll container, so the overflow would stop there instead
+   of reaching the frame's viewport. */
+html{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;}
+html,body{margin:0;padding:0;background:transparent;font-size:14px;}
+/* Shrink-wrap the diagram so its right-hand padding survives the overflow. */
+#env_diagram_3{padding:4px 2px;width:max-content;min-width:100%;box-sizing:border-box;}
+/* Where the browser draws a scrollbar that takes up space rather than an
+   overlay one, keep it slim: it sits directly under the diagram. resize()
+   measures whatever height it ends up with. */
+html::-webkit-scrollbar{height:8px;}
+html::-webkit-scrollbar-track{background:transparent;}
+html::-webkit-scrollbar-thumb{background:#c4c4c4;border-radius:4px;}
+html::-webkit-scrollbar-thumb:hover{background:#a8a8a8;}</style>
+</head>
+<body>
+<div id='env_diagram_3'></div>
+<script>
+var TRACE = {&quot;code&quot;: &quot;from operator import mul\ndef square(x):\n    return mul(x, x)\nsquare(-2)\n&quot;, &quot;trace&quot;: [{&quot;event&quot;: &quot;step_line&quot;, &quot;func_name&quot;: &quot;<module>&quot;, &quot;globals&quot;: {}, &quot;heap&quot;: {}, &quot;line&quot;: 1, &quot;ordered_globals&quot;: [], &quot;stack_to_render&quot;: [], &quot;stdout&quot;: &quot;&quot;}, {&quot;event&quot;: &quot;step_line&quot;, &quot;func_name&quot;: &quot;<module>&quot;, &quot;globals&quot;: {&quot;mul&quot;: [&quot;REF&quot;, 1]}, &quot;heap&quot;: {&quot;1&quot;: [&quot;FUNCTION&quot;, &quot;mul(...)&quot;, null]}, &quot;line&quot;: 2, &quot;ordered_globals&quot;: [&quot;mul&quot;], &quot;stack_to_render&quot;: [], &quot;stdout&quot;: &quot;&quot;}, {&quot;event&quot;: &quot;step_line&quot;, &quot;func_name&quot;: &quot;<module>&quot;, &quot;globals&quot;: {&quot;mul&quot;: [&quot;REF&quot;, 1], &quot;square&quot;: [&quot;REF&quot;, 2]}, &quot;heap&quot;: {&quot;1&quot;: [&quot;FUNCTION&quot;, &quot;mul(...)&quot;, null], &quot;2&quot;: [&quot;FUNCTION&quot;, &quot;square(x)&quot;, null]}, &quot;line&quot;: 4, &quot;ordered_globals&quot;: [&quot;mul&quot;, &quot;square&quot;], &quot;stack_to_render&quot;: [], &quot;stdout&quot;: &quot;&quot;}, {&quot;event&quot;: &quot;call&quot;, &quot;func_name&quot;: &quot;square&quot;, &quot;globals&quot;: {&quot;mul&quot;: [&quot;REF&quot;, 1], &quot;square&quot;: [&quot;REF&quot;, 2]}, &quot;heap&quot;: {&quot;1&quot;: [&quot;FUNCTION&quot;, &quot;mul(...)&quot;, null], &quot;2&quot;: [&quot;FUNCTION&quot;, &quot;square(x)&quot;, null]}, &quot;line&quot;: 2, &quot;ordered_globals&quot;: [&quot;mul&quot;, &quot;square&quot;], &quot;stack_to_render&quot;: [{&quot;encoded_locals&quot;: {&quot;x&quot;: -2}, &quot;frame_id&quot;: 1, &quot;func_name&quot;: &quot;square&quot;, &quot;is_highlighted&quot;: true, &quot;is_parent&quot;: false, &quot;is_zombie&quot;: false, &quot;ordered_varnames&quot;: [&quot;x&quot;], &quot;parent_frame_id_list&quot;: [], &quot;unique_hash&quot;: &quot;square_f1&quot;}], &quot;stdout&quot;: &quot;&quot;}, {&quot;event&quot;: &quot;step_line&quot;, &quot;func_name&quot;: &quot;square&quot;, &quot;globals&quot;: {&quot;mul&quot;: [&quot;REF&quot;, 1], &quot;square&quot;: [&quot;REF&quot;, 2]}, &quot;heap&quot;: {&quot;1&quot;: [&quot;FUNCTION&quot;, &quot;mul(...)&quot;, null], &quot;2&quot;: [&quot;FUNCTION&quot;, &quot;square(x)&quot;, null]}, &quot;line&quot;: 3, &quot;ordered_globals&quot;: [&quot;mul&quot;, &quot;square&quot;], &quot;stack_to_render&quot;: [{&quot;encoded_locals&quot;: {&quot;x&quot;: -2}, &quot;frame_id&quot;: 1, &quot;func_name&quot;: &quot;square&quot;, &quot;is_highlighted&quot;: true, &quot;is_parent&quot;: false, &quot;is_zombie&quot;: false, &quot;ordered_varnames&quot;: [&quot;x&quot;], &quot;parent_frame_id_list&quot;: [], &quot;unique_hash&quot;: &quot;square_f1&quot;}], &quot;stdout&quot;: &quot;&quot;}, {&quot;event&quot;: &quot;return&quot;, &quot;func_name&quot;: &quot;square&quot;, &quot;globals&quot;: {&quot;mul&quot;: [&quot;REF&quot;, 1], &quot;square&quot;: [&quot;REF&quot;, 2]}, &quot;heap&quot;: {&quot;1&quot;: [&quot;FUNCTION&quot;, &quot;mul(...)&quot;, null], &quot;2&quot;: [&quot;FUNCTION&quot;, &quot;square(x)&quot;, null]}, &quot;line&quot;: 3, &quot;ordered_globals&quot;: [&quot;mul&quot;, &quot;square&quot;], &quot;stack_to_render&quot;: [{&quot;encoded_locals&quot;: {&quot;__return__&quot;: 4, &quot;x&quot;: -2}, &quot;frame_id&quot;: 1, &quot;func_name&quot;: &quot;square&quot;, &quot;is_highlighted&quot;: true, &quot;is_parent&quot;: false, &quot;is_zombie&quot;: false, &quot;ordered_varnames&quot;: [&quot;x&quot;, &quot;__return__&quot;], &quot;parent_frame_id_list&quot;: [], &quot;unique_hash&quot;: &quot;square_f1&quot;}], &quot;stdout&quot;: &quot;&quot;}, {&quot;event&quot;: &quot;return&quot;, &quot;func_name&quot;: &quot;<module>&quot;, &quot;globals&quot;: {&quot;mul&quot;: [&quot;REF&quot;, 1], &quot;square&quot;: [&quot;REF&quot;, 2]}, &quot;heap&quot;: {&quot;1&quot;: [&quot;FUNCTION&quot;, &quot;mul(...)&quot;, null], &quot;2&quot;: [&quot;FUNCTION&quot;, &quot;square(x)&quot;, null]}, &quot;line&quot;: 4, &quot;ordered_globals&quot;: [&quot;mul&quot;, &quot;square&quot;], &quot;stack_to_render&quot;: [{&quot;encoded_locals&quot;: {&quot;__return__&quot;: 4, &quot;x&quot;: -2}, &quot;frame_id&quot;: 1, &quot;func_name&quot;: &quot;square&quot;, &quot;is_highlighted&quot;: false, &quot;is_parent&quot;: false, &quot;is_zombie&quot;: true, &quot;ordered_varnames&quot;: [&quot;x&quot;, &quot;__return__&quot;], &quot;parent_frame_id_list&quot;: [], &quot;unique_hash&quot;: &quot;square_f1_z&quot;}], &quot;stdout&quot;: &quot;&quot;}]};
+var OPTS = {&quot;jumpToEnd&quot;: false, &quot;startingInstruction&quot;: 1, &quot;compactFuncLabels&quot;: true, &quot;embeddedMode&quot;: true, &quot;showAllFrameLabels&quot;: false, &quot;hideOutput&quot;: true};
+var FIXED_HEIGHT = false;
+var TRIES = 0;
+function resize(){
+  if(FIXED_HEIGHT) return;
+  try{
+    // Measure the diagram, not the document: with overflow-y hidden the
+    // document is always exactly as tall as the frame, so measuring it would
+    // make every resize grow the frame and retrigger this handler.
+    var el=document.getElementById('env_diagram_3');
+    var h=el?el.offsetHeight:document.body.scrollHeight;
+    // Where scrollbars take up space (Windows/Linux, and macOS set to always
+    // show them), a horizontal scrollbar eats into the viewport; add its
+    // height back so it does not cover the bottom of the diagram.
+    h += Math.max(0, window.innerHeight - document.documentElement.clientHeight);
+    if(window.frameElement){window.frameElement.style.height=(h+8)+'px';}
+  }catch(e){}
+}
+function render(){
+  new ExecutionVisualizer('env_diagram_3', TRACE, OPTS);
+  setTimeout(resize, 60);
+  setTimeout(resize, 400);
+  setTimeout(resize, 1200);
+}
+function start(){
+  var js, css;
+  try{ var p=window.parent; js=p.__PYTUTOR_JS__; css=p.__PYTUTOR_CSS__; }catch(e){ js=null; }
+  if(!js){
+    // The runtime iframe may not have run yet; poll briefly for it.
+    if(TRIES++ < 400){ return setTimeout(start, 25); }
+    return;
+  }
+  var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+  var sc=document.createElement('script');sc.textContent=js;document.head.appendChild(sc);
+  render();
+}
+start();
+window.addEventListener('resize', resize);
+</script>
+</body>
+</html>" width='100%' height='250' scrolling='auto' style='width:100%;border:none;'></iframe></body></html>

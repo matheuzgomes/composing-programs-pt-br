@@ -1,0 +1,17 @@
+{
+  "name": "compondo-programas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "upstream:build": "node scripts/build-upstream.mjs",
+    "test": "node --test \"scripts/*.test.mjs\"",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-mathjax3": "^4.3.2",
+    "vitepress": "^1.6.4"
+  }
+}

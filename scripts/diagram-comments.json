@@ -1,0 +1,8 @@
+{
+  "Compute abs(x).": "Calcula abs(x).",
+  "# Causes an error": "# Causa um erro",
+  "Compute the nth Fibonacci number, for n >= 1.": "Calcula o n-ésimo número de Fibonacci, para n >= 1.",
+  "# Fibonacci numbers 0 and 1": "# Números de Fibonacci 0 e 1",
+  "# Which Fib number is curr?": "# Qual número de Fibonacci é curr?",
+  "Never called.": "Nunca é chamada."
+}
