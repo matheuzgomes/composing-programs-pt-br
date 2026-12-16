@@ -24,6 +24,10 @@ here and not to John DeNero.
 All 24 pages imported from the original are translated: chapters 1 to 3 and the appendices. The translation is still
 under review. The original is still being written, so new sections may appear there first.
 
+## Read it online
+
+The site is at <https://matheuzgomes.github.io/composing-programs-pt-br/>.
+
 ## Read it locally
 
 You need Node.js and npm.
@@ -53,6 +57,8 @@ The site opens at `http://localhost:5173`.
 | `scripts/` | Converter from the original format to Markdown, and its tests (`npm test`) |
 
 ## Contributing
+
+Open a pull request. It needs a passing build and the approval of the repository owner before it is merged.
 
 Use the terms in [GLOSSARY.md](GLOSSARY.md). It is in Portuguese.
 
